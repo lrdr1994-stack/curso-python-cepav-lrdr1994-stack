@@ -1,0 +1,5 @@
+print ("Hola,\nEntiendo quieres saber tu indice de masa corporal (IMC)\nTe ayudaré a resolverlo")
+a = float (input ("Indicame tu peso, (solo números): "))
+b = float (input ("Indicame tu altura, (solo números): "))
+c = float (a/(b**2))
+print ("Tú indice de masa corporal es de: ",c)
