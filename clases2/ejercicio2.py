@@ -1,0 +1,5 @@
+print ("Hola, soy tu calculadora de confianza\nEntiendo quieres calcular el area de un triangulo y yo te voy ayudar")
+a= float( input ("Dame la altura de tu triangulo: "))
+b= float( input ("Dame la base de tu triangulo: "))
+c= float ((a*b)/2)
+print("El area de tu triangulo es: ",c)
