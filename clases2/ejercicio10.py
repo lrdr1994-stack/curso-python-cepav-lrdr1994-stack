@@ -1,0 +1,6 @@
+print ("Hola,\nEntiendo quieres saber cual es la duración de tu actividad matutina en segundos\nTe ayudaré a resolverlo")
+a = int (input ("Dime cuantas horas duró la actividad: "))
+b = int (input ("Dime cuantos minutos duró la actividad: "))
+c = int (input ("Dime cuantos segundos duró la actividad: "))
+d= int ((a*3600)+(b*60)+c)
+print ("La duración total de tu actividad fue: ",d ," segundos")

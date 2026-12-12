@@ -1,0 +1,5 @@
+print ("Hola,\nEntiendo quieres saber el promedio de tus ultimas notas\nTe ayudaré a resolverlo")
+a = float (input ("Dame la puntuación del primer examen: "))
+b = float (input ("Dame la puntuación del segundo examen: "))
+c = float (input ("Dame la puntuación del tercer examen: "))
+print ("El promedio de tus notas es: ", (a+b+c)/3)
