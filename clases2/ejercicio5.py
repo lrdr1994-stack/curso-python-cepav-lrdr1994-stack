@@ -5,4 +5,4 @@ if a>b:
     print("El número ", a," es mayor")
 elif b>a:
     print("El número ", b," es mayor")
-else: print("Tus dos números son iguales")
+else: print("Tus dos números son iguales.")
